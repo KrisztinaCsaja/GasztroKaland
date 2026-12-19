@@ -1,0 +1,105 @@
+
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('../img/spanyolország/03-Spanyolorszag-tenyek.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.logo {
+    height: 120px;
+    width: auto;
+}
+
+.nav-link {
+           background-color: transparent;
+}
+
+
+.egyedi-menu-doboz {
+    display: flex;
+    justify-content: space-between;
+    flex-grow: 1;
+    margin-left: 40px;              
+    margin-right: 250px;             
+
+}
+
+.egyedi-menu {
+  font-size: 40px;
+  font-family: 'Lucida Sans', sans-serif;
+  font-weight: bold;
+  color: #ff1100;
+  text-shadow: 2px 2px 6px black;
+}
+
+.egyedi-menu:hover {
+  color: #fffb00;
+}
+
+
+
+.tartalom-doboz {
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;                   /* Kis hely az oldal legalján */
+    padding: 25px;
+    background-color: rgba(0, 0, 0, 0.65); /* Enyhén sötétített háttér, hogy a fehér falnál is látszódjon a szöveg */
+    border-radius: 12px;
+    color: white;
+    text-shadow: 1px 1px 3px black;        /* Élesebbé teszi a betűket */
+}
+
+
+
+h3 {
+    color: #e9e90d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+h3:hover
+{
+    color: #ff1100;
+}
+
+
+p {
+    font-weight: bold;
+    text-align: justify;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Szép, egységes lista jelölőkkel és térközzel */
+.desszert-lista {
+    list-style-type: none;
+    padding-left: 5px;
+}
+
+.desszert-lista li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.desszert-lista li::before {
+    content: "• ";
+    color: #ffc107;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+/* Telefonos nézet (768px alatt) – most már rendesen lezárva */
+@media (max-width: 768px) {
+    .egyedi-menu {
+        font-size: 24px;
+    }
+}
